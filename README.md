@@ -19,7 +19,7 @@ You don’t need to install anything manually, as all dependencies are already m
 This section is provided for reference only, to give you insight into how the project was set up.
 
 ## Dependencies
-- `npm install tailwindcss @tailwindcss/vite`
+- `npm install tailwindcss @tailwindcss/vite framer-motion`
 
 ## Configuration Dependencies
 - Update `vite.config.ts`:
