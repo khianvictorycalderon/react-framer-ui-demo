@@ -59,6 +59,22 @@ export default function App() {
         >
           X + Y Position
         </motion.div>
+
+        <motion.div
+          drag
+          whileDrag={{ scale: 1.2 }}
+          whileTap={{ rotate: -135 }}
+          whileHover={{
+            background: "blue",
+            cursor: "pointer"
+          }}
+          style={{ width: 100, height: 100, background: "red" }}
+          transition={{
+            duration: 0.5
+          }}
+        >
+          While
+        </motion.div>
       </div>
     </div>
   );
