@@ -37,6 +37,28 @@ export default function App() {
         >
           Rotate + Scale + Opacity
         </motion.div>
+
+        <motion.div
+          initial={{
+            x: -500,
+            y: -300
+          }}
+          animate={{
+            x: [-300, -100, 0],
+            y: 0
+          }}
+          transition={{
+            x: {
+              times: [0, 0.5, 1],
+              duration: 3
+            },
+            y: {
+              duration: 3
+            }
+          }}
+        >
+          X + Y Position
+        </motion.div>
       </div>
     </div>
   );
